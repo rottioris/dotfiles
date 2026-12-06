@@ -1,0 +1,31 @@
+# fish state (regenerable)
+.config/fish/fish_variables
+
+# caches
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# editor swap
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# env
+.env
+*.local
+
+# keepassxc databases
+*.kdbx
+
+# pulse audio cookie
+.config/pulse/cookie
+
+# nohup (accidental background runs)
+nohup.out
+
+# dconf database (binary, machine-specific)
+.config/dconf/user
