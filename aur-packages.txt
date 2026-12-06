@@ -1,0 +1,4 @@
+helium-browser-bin
+i3lock-color
+paru
+zathura-pdf-mupdf
