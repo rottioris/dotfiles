@@ -1,8 +1,8 @@
 # ~/.gitconfig
 
 [user]
-    name = rottioris
-    email = rottioris@proton.me
+    name = 
+    email = 
 
 [init]
     defaultBranch = main
