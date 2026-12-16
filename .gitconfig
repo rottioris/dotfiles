@@ -1,8 +1,9 @@
 # ~/.gitconfig
 
-[user]
-    name = 
-    email = 
+# La identidad (user.name / user.email) se configura localmente y no se
+# versiona. Ejecuta:
+#   git config --global user.name "Tu Nombre"
+#   git config --global user.email "tu@email"
 
 [init]
     defaultBranch = main
