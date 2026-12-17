@@ -1,2 +1,2 @@
 #!/bin/sh
-feh --no-fehbg --bg-scale '/home/ori/.config/background/snowy.jpg' 
+feh --no-fehbg --bg-scale "$HOME/.config/background/snowy.jpg"
